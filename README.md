@@ -1,5 +1,7 @@
 # PixelVault
 
+Hello world!
+
 PixelVault is a fictional online video game shop, built as a system under test for SDET training. It has a React
 frontend and six ASP.NET Core services. Each service uses controller → service → repository layering, and the
 service layers contain business rules written to be unit tested, mocked and mutation tested.
