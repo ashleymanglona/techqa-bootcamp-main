@@ -31,7 +31,7 @@ jobs:
 
       - name: Run Playwright tests (answers)
         working-directory: tests/PixelVault.E2ETests
-        run: npx playwright tests answers/
+        run: npx playwright test answers/
 
       - name: Set up Node.js 22
         uses: actions/setup-node@v5
